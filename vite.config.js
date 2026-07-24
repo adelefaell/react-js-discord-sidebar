@@ -5,6 +5,7 @@ import path from 'path'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/react-js-discord-sidebar/',
   plugins: [react()],
   resolve: {
     alias: {

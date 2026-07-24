@@ -5,5 +5,5 @@
 - Tooltip
 - Animated
 
-### Live URL: [Discord Sidebar](https://discord-sidebar-tailwindcss.netlify.app/)
+### Live URL: [Discord Sidebar](https://adelefaell.github.io/react-js-discord-sidebar/)
 
